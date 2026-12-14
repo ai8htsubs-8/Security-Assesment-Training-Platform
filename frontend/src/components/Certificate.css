@@ -1,0 +1,517 @@
+/* Certificate styles */
+
+.certificate-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.certificate-wrapper {
+    max-width: 900px;
+    width: 100%;
+}
+
+.certificate {
+    background: white;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    margin-bottom: 2rem;
+}
+
+/* Decorative Borders */
+.certificate-border {
+    padding: 2rem;
+    border: 8px solid #1e3a8a;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+.certificate-inner-border {
+    background: white;
+    padding: 3rem;
+    border: 2px solid #3b82f6;
+    position: relative;
+}
+
+/* Header */
+.certificate-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.certificate-logo {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
+}
+
+.certificate-heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+}
+
+
+/* Title */
+.certificate-title {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.certificate-title h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.certificate-divider {
+    width: 200px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+    margin: 1rem auto;
+}
+
+/* Body */
+.certificate-body {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.certificate-text {
+    font-size: 1.1rem;
+    color: #475569;
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+.certificate-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin: 1.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #3b82f6;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+.certificate-course {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #3b82f6;
+    margin: 1.5rem 0;
+}
+
+.certificate-details {
+    margin: 2rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.certificate-detail-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.detail-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.detail-value {
+    font-size: 1.3rem;
+    color: #1e3a8a;
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+/* Footer */
+.certificate-footer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid #e2e8f0;
+}
+
+.certificate-signature-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+
+.signature-line {
+    text-align: center;
+    min-width: 200px;
+}
+
+.signature-placeholder {
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+    min-height: 60px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.signature-text {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.5rem;
+    color: #1e3a8a;
+}
+
+.signature-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+/* Company Seal */
+.company-seal {
+    text-align: center;
+}
+
+.seal-circle {
+    width: 120px;
+    height: 120px;
+    border: 4px solid #1e3a8a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.5rem;
+    background: linear-gradient(135deg, #f1f5f9, white);
+    position: relative;
+}
+
+.seal-circle::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 2px solid #3b82f6;
+    border-radius: 50%;
+}
+
+.seal-text {
+    text-align: center;
+    z-index: 1;
+}
+
+.seal-company {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #1e3a8a;
+    letter-spacing: 1px;
+}
+
+.seal-tech {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #3b82f6;
+    letter-spacing: 2px;
+}
+
+/* Certificate ID */
+.certificate-id {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-family: 'Courier New', monospace;
+    margin-top: 1rem;
+}
+
+/* Action Buttons */
+.certificate-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.certificate-button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.certificate-button-primary {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+}
+
+.certificate-button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(30, 58, 138, 0.3);
+}
+
+.certificate-button-secondary {
+    background: white;
+    color: #1e3a8a;
+    border: 2px solid #1e3a8a;
+}
+
+.certificate-button-secondary:hover {
+    background: #f1f5f9;
+    transform: translateY(-2px);
+}
+
+/* Print Styles */
+@media print {
+    @page {
+        size: A4 landscape;
+        margin: 8mm;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    .certificate-container,
+    .certificate-container * {
+        visibility: visible;
+    }
+
+    .certificate-container {
+        background: white;
+        padding: 0;
+        margin: 0;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+
+    .certificate-wrapper {
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        display: block;
+    }
+
+    .certificate {
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .certificate-border {
+        padding: 0.4rem;
+        margin: 0;
+    }
+
+    .certificate-inner-border {
+        padding: 0.6rem 1rem;
+    }
+
+    .certificate-header {
+        margin-bottom: 0.3rem;
+    }
+
+    .certificate-heading {
+        font-size: 1.6rem;
+        letter-spacing: 1px;
+    }
+
+
+    .certificate-title {
+        margin: 0.3rem 0;
+    }
+
+    .certificate-title h1 {
+        font-size: 1.6rem;
+        margin: 0;
+        letter-spacing: 2px;
+    }
+
+    .certificate-divider {
+        width: 150px;
+        height: 2px;
+        margin: 0.3rem auto;
+    }
+
+    .certificate-body {
+        padding: 0.4rem 0;
+    }
+
+    .certificate-text {
+        font-size: 0.85rem;
+        margin: 0.3rem 0;
+    }
+
+    .certificate-name {
+        font-size: 1.6rem;
+        margin: 0.4rem 0;
+        padding-bottom: 0.3rem;
+        letter-spacing: 1px;
+        border-bottom-width: 2px;
+    }
+
+    .certificate-course {
+        font-size: 1.2rem;
+        margin: 0.4rem 0;
+    }
+
+    .certificate-details {
+        margin: 0.5rem 0;
+        gap: 1.5rem;
+    }
+
+    .detail-label {
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+    }
+
+    .detail-value {
+        font-size: 0.95rem;
+        margin-top: 0.2rem;
+    }
+
+    .certificate-footer {
+        margin-top: 0.6rem;
+        padding-top: 0.4rem;
+    }
+
+    .certificate-signature-section {
+        margin-bottom: 0.4rem;
+    }
+
+    .signature-line {
+        min-width: 150px;
+    }
+
+    .seal-circle {
+        width: 70px;
+        height: 70px;
+        border-width: 3px;
+        margin: 0 auto 0.3rem;
+    }
+
+    .seal-circle::before {
+        width: 58px;
+        height: 58px;
+        border-width: 1.5px;
+    }
+
+    .seal-company {
+        font-size: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+
+    .seal-tech {
+        font-size: 0.55rem;
+        letter-spacing: 1px;
+    }
+
+    .signature-placeholder {
+        min-height: 25px;
+        padding-bottom: 0.2rem;
+        margin-bottom: 0.3rem;
+        border-bottom-width: 1.5px;
+    }
+
+    .signature-text {
+        font-size: 1.1rem;
+    }
+
+    .signature-label {
+        font-size: 0.7rem;
+        margin-top: 0.2rem;
+    }
+
+    .certificate-id {
+        font-size: 0.6rem;
+        margin-top: 0.3rem;
+    }
+
+    /* Force background graphics */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .certificate-actions,
+    .App-header,
+    nav,
+    footer,
+    button {
+        display: none !important;
+    }
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .certificate-container {
+        padding: 1rem;
+    }
+
+    .certificate-border {
+        padding: 1rem;
+    }
+
+    .certificate-inner-border {
+        padding: 1.5rem;
+    }
+
+    .certificate-heading {
+        font-size: 2rem;
+    }
+
+    .certificate-title h1 {
+        font-size: 1.8rem;
+    }
+
+    .certificate-name {
+        font-size: 1.8rem;
+    }
+
+    .certificate-course {
+        font-size: 1.3rem;
+    }
+
+    .certificate-signature-section {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .certificate-details {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
